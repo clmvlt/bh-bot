@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(chmod:*)",
+      "Bash(npm install:*)",
+      "Bash(apt list:*)",
+      "Bash(fc-list:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
